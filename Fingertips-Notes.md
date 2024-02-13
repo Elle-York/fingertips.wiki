@@ -5,15 +5,15 @@ Within the fingertipsR package we can connect to the Fingertips website (https:/
 
 **R Resources**
 
-The fingertipsR guidance document (package vignette) https://docs.ropensci.org/fingertipsR/
+* The fingertipsR guidance document (package vignette) https://docs.ropensci.org/fingertipsR/
 
-An online paper which discusses the package in detail https://www.biorxiv.org/content/biorxiv/early/2017/09/15/189167.full.pdf
+* An online paper which discusses the package in detail https://www.biorxiv.org/content/biorxiv/early/2017/09/15/189167.full.pdf
 
-An online guide to each function https://www.rdocumentation.org/packages/fingertipsR/versions/0.1.3
+* An online guide to each function https://www.rdocumentation.org/packages/fingertipsR/versions/0.1.3
 
-Use in conjunction with PHEindicatormethods package https://cran.r-project.org/web/packages/PHEindicatormethods/index.html
+* Use in conjunction with PHEindicatormethods package https://cran.r-project.org/web/packages/PHEindicatormethods/index.html
 
-Online guidance from the Fingertips website https://fingertips.phe.org.uk/profile/guidance/supporting-information/api
+* Online guidance from the Fingertips website https://fingertips.phe.org.uk/profile/guidance/supporting-information/api
 
 
 **Functions in the fingertipsR package**
@@ -35,5 +35,5 @@ Online guidance from the Fingertips website https://fingertips.phe.org.uk/profil
 
 **Python with Fingertips**
 
-https://fingertips-py.readthedocs.io/en/latest/
-https://github.com/ukhsa-collaboration/PHDS_fingertips_py
+* https://fingertips-py.readthedocs.io/en/latest/
+* https://github.com/ukhsa-collaboration/PHDS_fingertips_py
