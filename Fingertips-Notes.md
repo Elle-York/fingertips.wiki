@@ -1,12 +1,13 @@
-With the fingertipsR package you can connect to the Fingertips website (https://fingertips.phe.org.uk/) and do the following:
+Within the fingertipsR package we can connect to the Fingertips website (https://fingertips.phe.org.uk/) and do the following:
 
 * create look ups
 * extract data
-* Resources
 
-The fingertipsR guidance document (package vignette) is available here https://docs.ropensci.org/fingertipsR/
+**Resources**
 
-An online paper which discusses the package in detail is here... https://www.biorxiv.org/content/biorxiv/early/2017/09/15/189167.full.pdf
+The fingertipsR guidance document (package vignette) https://docs.ropensci.org/fingertipsR/
+
+An online paper which discusses the package in detail https://www.biorxiv.org/content/biorxiv/early/2017/09/15/189167.full.pdf
 
 An online guide to each function https://www.rdocumentation.org/packages/fingertipsR/versions/0.1.3
 
