@@ -3,13 +3,18 @@ Within the fingertipsR package we can connect to the Fingertips website (https:/
 * create look ups
 * extract data
 
-**Resources**
+**R Resources**
 
 The fingertipsR guidance document (package vignette) https://docs.ropensci.org/fingertipsR/
 
 An online paper which discusses the package in detail https://www.biorxiv.org/content/biorxiv/early/2017/09/15/189167.full.pdf
 
 An online guide to each function https://www.rdocumentation.org/packages/fingertipsR/versions/0.1.3
+
+Use in conjunction with PHEindicatormethods package https://cran.r-project.org/web/packages/PHEindicatormethods/index.html
+
+Online guidance from the Fingertips website https://fingertips.phe.org.uk/profile/guidance/supporting-information/api
+
 
 **Functions in the fingertipsR package**
 
@@ -27,3 +32,8 @@ An online guide to each function https://www.rdocumentation.org/packages/fingert
 * indicator_order - Outputs a tibble of indicator ids and their sequence number for the provided domain and area type. This enables the user to order the indicators as they are ordered on the Fingertips website.
 * fingertips_stats - Returns a sentence that summarises the number of indicators, unique indicators and profiles	
 * deprivation_decile - This function uses the fingertips_data function to filter for the Index of multiple deprivation score for the year and area supplied, and returns the area code, along with the score and the deprivation decile, which is calculated using the ntile function from dplyr.
+
+**Python with Fingertips**
+
+https://fingertips-py.readthedocs.io/en/latest/
+https://github.com/ukhsa-collaboration/PHDS_fingertips_py
